@@ -1,4 +1,4 @@
-# leetcode1221.-
+# leetcode121.-
 
 <img width="1140" height="900" alt="image" src="https://github.com/user-attachments/assets/b97f5be8-9cd9-4c58-abb9-6bfab2d36a6b" />
 
